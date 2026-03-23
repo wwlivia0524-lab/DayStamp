@@ -1,0 +1,5 @@
+{
+  "name": "DayStamp",
+  "description": "A lightweight work clock-in app for tracking daily work hours and monthly attendance.",
+  "requestFramePermissions": []
+}
